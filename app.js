@@ -40,6 +40,12 @@
       duration: 346.56,
       durationLabel: "5:46",
     },
+    {
+      title: "Crossing the Sea",
+      src: "./media/07_crossing_the_sea.mp3",
+      duration: 342.96,
+      durationLabel: "5:42",
+    },
   ];
 
   const audio = document.getElementById("audio");
