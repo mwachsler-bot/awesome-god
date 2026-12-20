@@ -28,6 +28,12 @@
       duration: 326.16,
       durationLabel: "5:26",
     },
+    {
+      title: "Generation of Dispersion",
+      src: "./media/05_generation_of_dispersion.mp3",
+      duration: 303.624,
+      durationLabel: "5:03",
+    },
   ];
 
   const audio = document.getElementById("audio");
