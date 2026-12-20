@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Awesome God — McModeh</title>
+    <meta
+      name="description"
+      content="Listen to Awesome God by McModeh. Three songs: Awesome God, Mizmor L'Todah, and Sabbath, Day of Rest."
+    />
+    <meta name="theme-color" content="#f3e6d0" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Awesome God" />
+    <meta property="og:type" content="music.album" />
+    <meta property="og:title" content="Awesome God — McModeh" />
+    <meta
+      property="og:description"
+      content="Listen to the album Awesome God by McModeh."
+    />
+    <meta property="og:image" content="https://mwachsler-bot.github.io/awesome-god/media/awesome_god_cover.jpg" />
+    <meta property="og:image:width" content="1500" />
+    <meta property="og:image:height" content="1500" />
+    <meta property="og:image:alt" content="Awesome God album cover" />
+    <meta property="og:url" content="https://mwachsler-bot.github.io/awesome-god/" />
+    <meta property="og:site_name" content="Awesome God" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Awesome God — McModeh" />
+    <meta name="twitter:description" content="Listen to the album Awesome God by McModeh." />
+    <meta name="twitter:image" content="https://mwachsler-bot.github.io/awesome-god/media/awesome_god_cover.jpg" />
+    <link rel="canonical" href="https://mwachsler-bot.github.io/awesome-god/" />
+    <link rel="icon" href="./media/awesome_god_cover.jpg" type="image/jpeg" />
+    <link rel="apple-touch-icon" href="./media/awesome_god_cover.jpg" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-kicker">Album</span>
+          <span class="brand-name">Awesome God</span>
+        </div>
+        <button class="share-btn" id="share-btn" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M12 3v12m0-12 4 4m-4-4-4 4M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <span id="share-label">Share</span>
+        </button>
+      </header>
+
+      <main class="shell">
+        <section class="hero" aria-label="Now playing">
+          <div class="cover-wrap">
+            <img
+              class="cover"
+              src="./media/awesome_god_cover.jpg"
+              width="1500"
+              height="1500"
+              alt="Awesome God album cover"
+            />
+          </div>
+
+          <div class="now">
+            <p class="now-kicker" id="now-kicker">Ready to play</p>
+            <h1 class="album-title">Awesome God</h1>
+            <p class="artist">McModeh</p>
+            <h2 class="track-title" id="track-title">Awesome God</h2>
+          </div>
+
+          <div class="progress-block">
+            <div class="times">
+              <span id="elapsed">0:00</span>
+              <span id="remaining">-7:06</span>
+            </div>
+            <label class="sr-only" for="seek">Seek</label>
+            <input
+              id="seek"
+              class="seek"
+              type="range"
+              min="0"
+              max="1000"
+              value="0"
+              step="1"
+              aria-valuemin="0"
+              aria-valuemax="426"
+              aria-valuenow="0"
+              aria-valuetext="0:00 of 7:06"
+            />
+          </div>
+
+          <div class="controls" role="group" aria-label="Playback controls">
+            <button
+              class="icon-btn toggle"
+              id="shuffle-btn"
+              type="button"
+              aria-pressed="false"
+              aria-label="Shuffle"
+              title="Shuffle"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M16 4h4v4M20 4l-6.5 6.5M16 20h4v-4M20 20l-6.5-6.5M4 7h3.5L11 12M4 17h3.5L11 12"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+
+            <button class="icon-btn" id="prev-btn" type="button" aria-label="Previous track">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 6v12M18 6 9 12l9 6V6Z" fill="currentColor" />
+              </svg>
+            </button>
+
+            <button class="play-btn" id="play-btn" type="button" aria-label="Play">
+              <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M8 5.5v13l11-6.5L8 5.5Z" fill="currentColor" />
+              </svg>
+              <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 5h3.5v14H7V5Zm6.5 0H17v14h-3.5V5Z" fill="currentColor" />
+              </svg>
+            </button>
+
+            <button class="icon-btn" id="next-btn" type="button" aria-label="Next track">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M18 6v12M6 6l9 6-9 6V6Z" fill="currentColor" />
+              </svg>
+            </button>
+
+            <button
+              class="icon-btn toggle"
+              id="repeat-btn"
+              type="button"
+              aria-pressed="false"
+              aria-label="Repeat all"
+              title="Repeat all"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M17 2.5 20.5 6 17 9.5M20.5 6H8a4 4 0 0 0-4 4v1.5M7 21.5 3.5 18 7 14.5M3.5 18H16a4 4 0 0 0 4-4v-1.5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </div>
+
+          <div class="volume-row">
+            <label class="volume-label" for="volume">Volume</label>
+            <input id="volume" class="volume" type="range" min="0" max="1" step="0.01" value="1" />
+          </div>
+        </section>
+
+        <section class="playlist" aria-labelledby="playlist-heading">
+          <div class="playlist-head">
+            <h2 id="playlist-heading">Tracklist</h2>
+            <p>3 songs</p>
+          </div>
+          <ol class="tracks" id="tracklist"></ol>
+        </section>
+      </main>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden>Link copied</div>
+    <audio id="audio" preload="metadata" playsinline webkit-playsinline></audio>
+    <script src="./app.js"></script>
+  </body>
+</html>
