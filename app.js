@@ -34,6 +34,12 @@
       duration: 303.624,
       durationLabel: "5:03",
     },
+    {
+      title: "David and Goliath",
+      src: "./media/06_david_and_goliath.mp3",
+      duration: 346.56,
+      durationLabel: "5:46",
+    },
   ];
 
   const audio = document.getElementById("audio");
