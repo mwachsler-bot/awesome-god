@@ -22,6 +22,12 @@
       duration: 332.460408,
       durationLabel: "5:32",
     },
+    {
+      title: "Bedtime Prayer",
+      src: "./media/04_bedtime_prayer.mp3",
+      duration: 326.16,
+      durationLabel: "5:26",
+    },
   ];
 
   const audio = document.getElementById("audio");
