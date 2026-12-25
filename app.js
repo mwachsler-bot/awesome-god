@@ -46,6 +46,12 @@
       duration: 342.96,
       durationLabel: "5:42",
     },
+    {
+      title: "Yehi Ratzon (יהי רצון)",
+      src: "./media/08_yehi_ratzon.mp3",
+      duration: 340.032,
+      durationLabel: "5:40",
+    },
   ];
 
   const audio = document.getElementById("audio");
